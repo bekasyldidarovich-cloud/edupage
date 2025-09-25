@@ -183,6 +183,11 @@
   grid-row: 3/7;
   background-color: #e5ffff;
 }
+    @media screen and (max-width: 600px) {
+  .container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
   </style>
   <body>
     <div style="display: flex" class="head">
